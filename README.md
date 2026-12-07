@@ -57,9 +57,9 @@ Compare the original, opened, and closed images.
 
 ## Developed By
 
-**Name:** ____________________________
+**Name:** THEJASHREE S
 
-**Register No:** ______________________
+**Register No:** 212224240175
 
 ## Output
 
